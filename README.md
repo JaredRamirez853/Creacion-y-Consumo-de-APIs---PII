@@ -124,11 +124,5 @@ Base: `api/external`
 
 ---
 
-## Sugerencia de pruebas rápidas
-
-Puedes probar con:
-
-- Swagger/OpenAPI
-- Postman
-- Archivo `MiPrimerAPI/MiPrimerAPI.http` (si lo abres en el IDE)
-
+## Créditos 
+- **Hecho por Jared RAmirez**
